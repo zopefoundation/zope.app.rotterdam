@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.app.rotterdam"
-version = "6.1.dev0"
+version = "6.1"
 description = "Rotterdam -- A Zope 3 ZMI Skin"
 license = "ZPL-2.1"
 classifiers = [
